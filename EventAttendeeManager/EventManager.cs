@@ -1,0 +1,54 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace EventAttendeeManager
+{
+    public class EventManager
+    {
+        private HashSet<string> attendees = new HashSet<string>();
+
+        // Add an attendee
+        public void AddAttendee(string name)
+        {
+            if (attendees.Add(name))
+            {
+                Console.WriteLine($"\"{name}\" has been registered successfully.");
+            }
+            else
+            {
+                Console.WriteLine($"\"{name}\" is already registered.");
+            }
+        }
+
+        // Remove an attendee
+        public void RemoveAttendee(string name)
+        {
+            if (attendees.Remove(name))
+            {
+                Console.WriteLine($"\"{name}\" has been removed.");
+            }
+            else
+            {
+                Console.WriteLine($"\"{name}\" was not found in the registration list.");
+            }
+        }
+
+        // Display all attendees
+        public void DisplayAllAttendees()
+        {
+            Console.WriteLine("\n--- Registered Attendees ---");
+            if (attendees.Count == 0)
+            {
+                Console.WriteLine("No one is registered yet.");
+            }
+            else
+            {
+                foreach (var attendee in attendees)
+                {
+                    Console.WriteLine(attendee);
+                }
+            }
+            Console.WriteLine(); // Extra line for readability
+        }
+    }
+}

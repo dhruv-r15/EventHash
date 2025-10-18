@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventAttendeeManager", "EventAttendeeManager\EventAttendeeManager.csproj", "{6ACB9849-25A9-4ADA-82EA-A9D634AE21EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6ACB9849-25A9-4ADA-82EA-A9D634AE21EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ACB9849-25A9-4ADA-82EA-A9D634AE21EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ACB9849-25A9-4ADA-82EA-A9D634AE21EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ACB9849-25A9-4ADA-82EA-A9D634AE21EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {26593DE3-0476-4186-A0EA-72F54B058F13}
+	EndGlobalSection
+EndGlobal
